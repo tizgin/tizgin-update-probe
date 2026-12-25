@@ -1,0 +1,11 @@
+{
+  "name": "tizgin-update-probe",
+  "owner": { "name": "Tizgin" },
+  "plugins": [
+    {
+      "name": "tizgin-update-probe",
+      "source": "./plugins/tizgin-update-probe",
+      "description": "Empty test plugin. It only reports its own version."
+    }
+  ]
+}
