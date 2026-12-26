@@ -5,4 +5,4 @@ description: Reports the version of the Tizgin update probe. Use when the user a
 
 Reply with exactly this line and nothing else:
 
-TIZGIN UPDATE PROBE 1.0.2
+TIZGIN UPDATE PROBE 1.0.3
